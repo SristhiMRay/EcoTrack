@@ -1,0 +1,136 @@
+{
+  "areas": [
+    {
+      "id": "main-gate",
+      "name": "Main Gate",
+      "icon": "🚪",
+      "description": "Campus Main Entrance",
+      "dustbins": [
+        {
+          "id": "mg-1",
+          "location": "Main Gate to Canteen",
+          "steps": 80,
+          "meters": 60,
+          "description": "Dustbin near canteen entrance"
+        }
+      ]
+    },
+    {
+      "id": "canteen",
+      "name": "Canteen Area",
+      "icon": "🍽️",
+      "description": "Cafeteria & Food Court",
+      "dustbins": [
+        {
+          "id": "ca-1",
+          "location": "Stairs to Canteen",
+          "steps": 11,
+          "meters": 8,
+          "description": "First dustbin at canteen stairs"
+        },
+        {
+          "id": "ca-2",
+          "location": "Stairs to Second Dustbin",
+          "steps": 35,
+          "meters": 26,
+          "description": "Second dustbin location"
+        }
+      ]
+    },
+    {
+      "id": "1st-floor",
+      "name": "1st Floor",
+      "icon": "1️⃣",
+      "description": "First Floor Corridor",
+      "dustbins": [
+        {
+          "id": "f1-1",
+          "location": "1st Floor Besides Lift",
+          "steps": 8,
+          "meters": 6,
+          "description": "Near lift area"
+        },
+        {
+          "id": "f1-2",
+          "location": "1st Floor Oppo 119 Class",
+          "steps": 5,
+          "meters": 4,
+          "description": "Opposite to classroom 119"
+        }
+      ]
+    },
+    {
+      "id": "2nd-floor",
+      "name": "2nd Floor",
+      "icon": "2️⃣",
+      "description": "Second Floor Corridor",
+      "dustbins": [
+        {
+          "id": "f2-1",
+          "location": "2nd Floor Besides Lift",
+          "steps": 5,
+          "meters": 4,
+          "description": "Near lift area"
+        },
+        {
+          "id": "f2-2",
+          "location": "2nd Floor Corridor End",
+          "steps": 3,
+          "meters": 2,
+          "description": "End of corridor section"
+        }
+      ]
+    },
+    {
+      "id": "3rd-floor",
+      "name": "3rd Floor",
+      "icon": "3️⃣",
+      "description": "Third Floor Corridor",
+      "dustbins": [
+        {
+          "id": "f3-1",
+          "location": "3rd Floor 7th Steps Besides Lift",
+          "steps": 7,
+          "meters": 5,
+          "description": "7 steps from lift"
+        },
+        {
+          "id": "f3-2",
+          "location": "3rd Floor Oppo 320",
+          "steps": 11,
+          "meters": 8,
+          "description": "Opposite to room 320"
+        },
+        {
+          "id": "f3-3",
+          "location": "3rd Floor Side Area",
+          "steps": 5,
+          "meters": 4,
+          "description": "Side corridor area"
+        }
+      ]
+    },
+    {
+      "id": "4th-floor",
+      "name": "4th Floor",
+      "icon": "4️⃣",
+      "description": "Fourth Floor Corridor",
+      "dustbins": [
+        {
+          "id": "f4-1",
+          "location": "4th Seminar Hall Opposite",
+          "steps": 10,
+          "meters": 7,
+          "description": "Opposite to seminar hall"
+        },
+        {
+          "id": "f4-2",
+          "location": "4th Staff Room Opposite",
+          "steps": 5,
+          "meters": 4,
+          "description": "Opposite to staff room"
+        }
+      ]
+    }
+  ]
+}
